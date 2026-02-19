@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Interest Form</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white p-8 rounded-lg shadow-lg w-full max-w-md">
+    <h2 class="text-2xl font-bold text-center mb-6">User Interest Form</h2>
+
+    <form id="interestForm" class="space-y-6">
+
+      <!-- Food Interest -->
+      <div>
+        <p class="font-semibold mb-2">1. What food do you like?</p>
+        <label class="block"><input type="checkbox" name="food" value="Pizza"> Pizza</label>
+        <label class="block"><input type="checkbox" name="food" value="Burger"> Burger</label>
+        <label class="block"><input type="checkbox" name="food" value="Pasta"> Pasta</label>
+        <label class="block"><input type="checkbox" name="food" value="Salad"> Salad</label>
+      </div>
+
+      <!-- Colour Interest -->
+      <div>
+        <p class="font-semibold mb-2">2. What colours do you like?</p>
+        <label class="block"><input type="checkbox" name="colour" value="Red"> Red</label>
+        <label class="block"><input type="checkbox" name="colour" value="Blue"> Blue</label>
+        <label class="block"><input type="checkbox" name="colour" value="Green"> Green</label>
+        <label class="block"><input type="checkbox" name="colour" value="Black"> Black</label>
+      </div>
+
+      <!-- Submit -->
+      <button
+        type="submit"
+        class="w-full bg-yellow-600 text-white py-2 rounded hover:bg-blue-700 transition"
+      >
+        Submit
+      </button>
+
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
